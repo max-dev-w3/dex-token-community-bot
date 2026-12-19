@@ -2,7 +2,7 @@
 from typing import Any, Optional
 import httpx
 
-DEXSCREENER_TOKEN_URL = "https://dexscreener.comdex/tokens/{address}"
+DEXSCREENER_TOKEN_URL = "https://api.https://dexscreener.com{address}"
 
 @dataclass
 class TokenMarketStats:
